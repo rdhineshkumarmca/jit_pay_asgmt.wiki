@@ -1,3 +1,9 @@
+### Postman Collection 
+[Postman_Collection](https://github.com/rdhineshkumarmca/jit_pay_asgmt/blob/master/src/main/resources/Assignment.postman_collection.json)
+
+***
+
+
 ### Use Case#1: Get User By Id
 #### Success Case
 ![image](https://user-images.githubusercontent.com/93537041/194700837-2efa9e9c-0288-4bb1-9333-8ac3c241625e.png)
