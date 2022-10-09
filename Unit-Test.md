@@ -1,4 +1,4 @@
-### Get User By Id
+### Scenario#1: Get User By Id
 #### Success Case
 ![image](https://user-images.githubusercontent.com/93537041/194700837-2efa9e9c-0288-4bb1-9333-8ac3c241625e.png)
 #### Failure Case: Requested ID is not valid
@@ -6,7 +6,7 @@
 
 ***
 
-### Create User
+### Scenario#2: Create User
 #### Success Case
 ![image](https://user-images.githubusercontent.com/93537041/194700911-f998843a-0783-4bdc-91d5-69d834e8cdaf.png)
 #### Failure Case: Requested Email is already present
@@ -14,7 +14,7 @@
 
 ***
 
-### Update User
+### Scenario#3: Update User
 #### Success Case
 ![image](https://user-images.githubusercontent.com/93537041/194701211-f20b39cb-3d0f-464a-8050-b36f6267873a.png)
 #### Failure Case: Requested UserId is not present
@@ -22,7 +22,7 @@
 
 ***
 
-### Get Location By ID
+### Scenario#4: Get Location By ID
 #### Success Case
 ![image](https://user-images.githubusercontent.com/93537041/194737058-f404e620-194a-4e0c-89d0-e02395d2b33a.png)
 #### Failure Case: Requested Location ID is not present
@@ -30,7 +30,7 @@
 
 ***
 
-### Create Location
+### Scenario#5: Create Location
 #### Success Case
 ![image](https://user-images.githubusercontent.com/93537041/194737104-bce99dd6-313d-4ec5-9c18-3ca9cc9710d5.png)
 #### Failure Case: Requested longitude and latitude is already present with respect to userID
@@ -38,7 +38,7 @@
 
 ***
 
-### Get Recent Location By USER ID
+### Scenario#6: Get Recent Location By USER ID
 #### Success Case
 ![image](https://user-images.githubusercontent.com/93537041/194737371-67b1544e-13f4-49d1-8fd4-99051e754f84.png)
 #### Failure Case: Requested User ID is not present
@@ -48,7 +48,7 @@
 
 ***
 
-### Get Location with in date and time range
+### Scenario#7: Get Location with in date and time range
 #### Success Case
 ![image](https://user-images.githubusercontent.com/93537041/194737485-db26de1a-d327-45b5-86c2-36f2d776ca11.png)
 #### Failure Case: There is nothing location found within the range
